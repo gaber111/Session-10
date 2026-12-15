@@ -6,6 +6,10 @@ Session 10: build the 57357 Hospital landing page with Flexbox.
 
 A landing page for 57357 Hospital: a top bar and navigation, a hero banner with the "A Better Life For A Better Future" message, a services section with illustrated cards, and supporting sections built entirely on Flexbox so the rows wrap cleanly at smaller widths.
 
+## Screenshot
+
+![Session 10 page](screenshot.jpg)
+
 ## Tech used
 
 HTML5, CSS3 (Flexbox), local image assets.
